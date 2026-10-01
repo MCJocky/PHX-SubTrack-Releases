@@ -1,5 +1,40 @@
 # Changelog
 
+## 1.0
+
+### Stable release and device support
+
+- Promoted PHX SubTrack to its first stable release.
+- Added adaptive compact, medium, and expanded layouts for phones, tablets, split-screen windows, and supported book-style foldables in one APK.
+- Kept phones in portrait where Android permits it while allowing tablets and unfolded foldables to rotate.
+- Kept physical-device orientation classification separate from window-width layout selection.
+- Added responsive side and bottom navigation with improved alignment and state retention.
+
+### Overview and interface
+
+- Redesigned the Overview around the distribution donut, interactive category totals, and compact next-due information.
+- Made monthly costs and available budget optional, reorderable Overview cards.
+- Improved large-tablet dashboard sizing, dialog widths, keyboard reachability, long-name truncation, and larger-font behavior.
+- Improved donut label measurement and centering for long values and wider currency symbols.
+- Refined the PHX wordmark gradient and PHX Frost light appearance.
+- Changed swipe-to-delete so subscription cards remain fully visible on the left while revealing the delete action.
+
+### Search, currencies, and updates
+
+- Search now matches the beginning of a subscription name or any word in it.
+- Added locale-aware German and English amount input with validation for malformed grouping.
+- Expanded the display currency catalog to 49 ISO currencies with currency-specific fraction digits.
+- Added a one-time, local currency suggestion from the Android device region for new installations.
+- Preserved existing and manually selected currencies across later region changes and retained legacy symbol compatibility.
+- Improved automatic and manual update feedback, last-check timestamps, and the public release-feed fallback.
+
+### Compatibility
+
+- Preserved subscriptions, budgets, categories, settings, reminders, CSV export, and compatible backup files.
+- Verified in-place updates from the public 0.9.7 release with retained local data.
+- Retained Android 8.0 as the minimum supported version and German and English as the supported app languages.
+- Flip and clamshell devices remain outside official support.
+
 ## 0.9.7 Beta
 
 ### Phone and tablet support
