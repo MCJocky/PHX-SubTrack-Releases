@@ -7,15 +7,20 @@
 
 <p align="center">
   <img alt="Stable" src="https://img.shields.io/badge/status-stable-22c55e">
-  <img alt="Version 1.0" src="https://img.shields.io/badge/version-1.0-ec2b7a">
+  <img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-ec2b7a">
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
 </p>
 
 ## Download
 
-Download **[`PHX-SubTrack-v1.0.apk`](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/download/v1.0/PHX-SubTrack-v1.0.apk)** from the [PHX SubTrack 1.0 release](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/tag/v1.0).
+Download **[`PHX-SubTrack-v1.0.1.apk`](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/download/v1.0.1/PHX-SubTrack-v1.0.1.apk)** from the [PHX SubTrack 1.0.1 release](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/tag/v1.0.1).
 
 PHX SubTrack requires Android 8.0 (API 26) or newer. One APK adapts to phones, tablets, split-screen windows, and supported book-style foldables.
+
+## Latest hotfix — 1.0.1
+
+- Amount entry accepts a decimal dot or comma in German and English, while preserving language-specific thousands grouping.
+- The PHX SubTrack header aligns with the expanded tablet Overview cards.
 
 ## Highlights
 
@@ -76,7 +81,7 @@ Older screenshots remain available in the [`screenshots/0.9.7`](screenshots/0.9.
 
 ## Installation
 
-1. Download **`PHX-SubTrack-v1.0.apk`** from the 1.0 release.
+1. Download **`PHX-SubTrack-v1.0.1.apk`** from the 1.0.1 release.
 2. Open the downloaded APK on your Android device.
 3. If Android asks, allow your browser or file manager to install apps from this source.
 4. Install the update over your existing PHX SubTrack version to retain local data.
@@ -85,7 +90,7 @@ SubTrack checks GitHub Releases once per day. You can also run a manual check fr
 
 ## Data, backups, and privacy
 
-Subscription data and settings remain on your device. Backups are created only when you choose **Create backup**. Existing 0.9.5, 0.9.6, and 0.9.7 app data and compatible backup files remain supported by version 1.0.
+Subscription data and settings remain on your device. Backups are created only when you choose **Create backup**. Existing 0.9.5, 0.9.6, and 0.9.7 app data and compatible backup files remain supported by version 1.0.1.
 
 On a new installation, SubTrack can suggest a display currency from Android's configured device region. This happens locally and uses no location permission, GPS, IP lookup, or network-based location. Changing the display currency never converts saved amounts.
 
@@ -104,3 +109,4 @@ Use **Settings → Bug Report** inside the app or open a [GitHub issue](https://
 ## Release history
 
 See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
+

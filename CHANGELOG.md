@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.1 — 2026-10-03
+
+### Fixed
+
+- Amount fields for new and edited subscriptions and monthly budgets now accept a decimal dot or comma in both German and English, such as `9.99` and `9,99`.
+- Preserved valid language-specific thousands grouping and localized currency display. Invalid or incomplete input continues to be rejected.
+- Aligned the PHX SubTrack wordmark with the wider Overview cards on expanded tablet layouts.
+
+### Compatibility
+
+- Existing subscriptions, budgets, settings, backup files, and saved amounts are unchanged.
+- Install over the existing app to retain local data. Android 8.0 remains supported.
+
 ## 1.0
 
 ### Stable release and device support
@@ -135,4 +148,6 @@
 - Verified category visibility, editing, deletion, reassignment, language changes, and theme changes.
 - Verified lists, totals, charts, search, budget calculations, and next-due information.
 - Verified the full updater path from an installed 0.9.4 build to the published 0.9.5 APK.
+
+
 
