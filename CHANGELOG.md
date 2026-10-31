@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.1.0 — 2026-10-31
+
+- Outlined the dashboard's clickable donut-category rows, highlighting the selected category in the accent color.
+- Added an archive view for subscriptions, with archiving and reactivation from the edit dialog.
+- Made the Active/Archived view selector easier to find using the same compact button style as the category filters.
+- Use filled buttons for archive actions. Swiping an archived subscription reveals reactivation; deletion from the archive is a separate edit-dialog button with confirmation and Undo.
+- Archived subscriptions retain their original fields and are excluded from active totals, charts, upcoming payments, and monthly reminders.
+- Included archive status in backups and added a Status column to CSV exports; archived entries have no upcoming payment date in the CSV.
+- Moved subscription loading and subscription, category, budget, and restore writes off the UI thread, retaining committed data across activity recreation.
+- Publish changes only after successful writes; failed saves keep the form open and show a dismissible error dialog.
+- Store exact Double budget values as decimal strings while continuing to read legacy Float settings and older backups.
+- Protect backup restoration with a persisted rollback journal, recovering the original subscriptions and settings after a partial failure or interrupted restore.
+- Refresh date-dependent views on resume and at least every 30 seconds, including next-payment sorting and labels.
+- Added the About SubTrack dialog with developer information, installed version, and a styled GitHub project button.
+- Added tests for archive/reactivation, CSV status, precise budgets, failed writes, rollback recovery, month ends, leap years, and state restoration.
+- Kept the existing category-visibility behavior, supported languages, currencies, navigation, and minimum Android version.
+
+Full notes / Vollständige Hinweise: [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
 ## 1.0.1 — 2026-10-03
 
 ### Fixed

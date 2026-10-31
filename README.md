@@ -1,112 +1,109 @@
 # PHX SubTrack
 
-<p align="center">
-  <strong>A focused subscription tracker for Android phones, tablets, and supported book-style foldables.</strong><br>
-  Keep recurring costs, budgets, categories, reminders, and backups in one place.
-</p>
+A free, local subscription tracker for Android phones, tablets, and supported book-style foldables. Track recurring costs, budgets, and upcoming payments without an account.
 
-<p align="center">
-  <img alt="Stable" src="https://img.shields.io/badge/status-stable-22c55e">
-  <img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-ec2b7a">
-  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
-</p>
+Ein kostenloser, lokaler Abo-Tracker für Android-Smartphones, Tablets und unterstützte Book-Foldables. Behalte laufende Kosten, Budgets und nächste Abbuchungen ohne Benutzerkonto im Blick.
 
-## Download
+![Version 1.1.0](https://img.shields.io/badge/version-1.1.0-ec2b7a)
+![Stable](https://img.shields.io/badge/status-stable-22c55e)
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84)
 
-Download **[`PHX-SubTrack-v1.0.1.apk`](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/download/v1.0.1/PHX-SubTrack-v1.0.1.apk)** from the [PHX SubTrack 1.0.1 release](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/tag/v1.0.1).
+## Download / Herunterladen
 
-PHX SubTrack requires Android 8.0 (API 26) or newer. One APK adapts to phones, tablets, split-screen windows, and supported book-style foldables.
+**[Download PHX-SubTrack-v1.1.0.apk](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/download/v1.1.0/PHX-SubTrack-v1.1.0.apk)** · **[Release 1.1.0](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/tag/v1.1.0)**
 
-## Latest hotfix — 1.0.1
+Android **8.0 (API 26)** or newer. One APK for all supported device types. Install over the existing app to retain your local data; do not uninstall first. If Android asks, allow your browser or file manager to install apps from this source.
 
-- Amount entry accepts a decimal dot or comma in German and English, while preserving language-specific thousands grouping.
-- The PHX SubTrack header aligns with the expanded tablet Overview cards.
+Android **8.0 (API 26)** oder neuer. Eine APK für alle unterstützten Gerätetypen. Installiere das Update über die vorhandene App, um lokale Daten zu behalten; deinstalliere sie vorher nicht. Erlaube bei Bedarf deinem Browser oder Dateimanager die Installation aus dieser Quelle.
 
-## Highlights
+Checksums / Prüfsummen: [SHA256SUMS.txt](SHA256SUMS.txt)
 
-- Adaptive compact, medium, and expanded layouts
-- Portrait orientation on phones where Android permits it; portrait and landscape on tablets
-- Responsive layouts for split screen, resizable windows, and supported book-style foldables
-- Four main pages: **Overview**, **Subscriptions**, **Budget**, and **Settings**
-- Distribution donut, category totals, and next-due information
-- Optional monthly-cost and available-budget cards that can be shown, hidden, and reordered
-- Search by the beginning of a subscription name or any word in it
-- Built-in and custom categories with filters, colors, visibility, and ordering controls
-- Monthly budget, remaining balance, and category breakdowns
-- Monthly, quarterly, half-yearly, and yearly billing intervals
-- Optional reminders and daily GitHub update checks
-- German, English, or automatic system language
-- Region-based currency suggestion on a new installation, with 49 supported display currencies
-- Light, Graphite, Midnight, Deep Black, and System appearances
-- Multiple accent colors and selectable app icons
-- JSON backup and restore plus CSV export
-- Local data storage with no required account, advertisements, subscriptions, or locked features
+## What's new in 1.1.0
+
+- **Subscription archive:** archive services you no longer use and reactivate them later without losing their details. Archived entries are excluded from active costs, budgets, the donut, upcoming payments, and monthly reminders.
+- **Clear archive controls:** Active and Archived buttons match the category filters. Swiping archived entries offers reactivation. Deletion from the archive has a separate button, confirmation, and Undo.
+- **Quieter, clearer overview:** subtle outlines make donut categories visibly interactive; dialog actions stay stable while closing after archiving or reactivation.
+- **More reliable saving:** data loading and writes run in the background; changes are applied after successful storage, with error feedback on failed saves.
+- **Budget and restore improvements:** preserve budget precision and recover from partially failed or interrupted backup restores.
+- **Current dates and About:** payment dates refresh on resume and day changes. The new About dialog shows developer MCJocky, the version, and a GitHub project button.
+- **Exports:** backups retain archive status; CSV adds a Status column.
+
+Full bilingual notes: [RELEASE_NOTES.md](RELEASE_NOTES.md). Previous releases: [CHANGELOG.md](CHANGELOG.md).
+
+## Neu in 1.1.0
+
+- **Abo-Archiv:** Nicht mehr genutzte Dienste archivieren und später mit allen Details reaktivieren. Archivierte Einträge zählen nicht zu aktiven Kosten, Budget, Donut, nächsten Abbuchungen oder monatlichen Erinnerungen.
+- **Klare Archivbedienung:** Aktiv und Archiv im Stil der Kategoriefilter. Wischen im Archiv bietet Reaktivieren. Zum Löschen gibt es einen separaten Button mit Bestätigung und Rückgängig-Option.
+- **Ruhigere, deutlichere Übersicht:** Dezente Konturen kennzeichnen die anklickbaren Donut-Kategorien. Beim Schließen wechseln die Archiv-Buttons nicht mehr kurz ihren Inhalt.
+- **Zuverlässiger speichern:** Laden und Speichern laufen im Hintergrund. Änderungen werden erst nach erfolgreicher Speicherung übernommen; Fehler werden angezeigt.
+- **Budget und Wiederherstellung:** Genauere Budgets sowie Schutz vor teilweise übernommenen oder unterbrochenen Backup-Wiederherstellungen.
+- **Aktuelle Termine und Info-Dialog:** Abbuchungsdaten aktualisieren sich beim Zurückkehren und bei Tageswechseln. „Über SubTrack“ zeigt Entwickler MCJocky, Version und einen GitHub-Button.
+- **Export:** Backups bewahren den Archivstatus; CSV erhält eine Status-Spalte.
+
+Vollständige zweisprachige Hinweise: [RELEASE_NOTES.md](RELEASE_NOTES.md). Versionsverlauf: [CHANGELOG.md](CHANGELOG.md).
 
 ## Screenshots
 
-### Smartphone
+Current 1.1.0 screenshots use English, USD, and synthetic example data. / Aktuelle 1.1.0-Aufnahmen mit englischer Oberfläche, USD und ausschließlich Beispieldaten.
+
+### Smartphone · Pixel 6
 
 <table>
   <tr>
-    <td align="center"><strong>Overview</strong><br><a href="screenshots/1.0/smartphone/overview.png"><img src="screenshots/1.0/smartphone/overview.png" width="220" alt="PHX SubTrack smartphone overview"></a></td>
-    <td align="center"><strong>Subscriptions</strong><br><a href="screenshots/1.0/smartphone/subscriptions.png"><img src="screenshots/1.0/smartphone/subscriptions.png" width="220" alt="PHX SubTrack smartphone subscription list"></a></td>
-    <td align="center"><strong>Budget</strong><br><a href="screenshots/1.0/smartphone/budget.png"><img src="screenshots/1.0/smartphone/budget.png" width="220" alt="PHX SubTrack smartphone budget"></a></td>
-    <td align="center"><strong>Settings</strong><br><a href="screenshots/1.0/smartphone/settings.png"><img src="screenshots/1.0/smartphone/settings.png" width="220" alt="PHX SubTrack smartphone settings"></a></td>
+    <td align="center"><strong>Overview / Übersicht</strong><br><a href="screenshots/1.1.0/smartphone/overview.png"><img src="screenshots/1.1.0/smartphone/overview.png" width="230" alt="1.1.0 smartphone overview with subtle interactive category outlines"></a></td>
+    <td align="center"><strong>Subscriptions / Abos</strong><br><a href="screenshots/1.1.0/smartphone/subscriptions.png"><img src="screenshots/1.1.0/smartphone/subscriptions.png" width="230" alt="Active subscriptions with category-style archive view buttons"></a></td>
+    <td align="center"><strong>Archive / Archiv</strong><br><a href="screenshots/1.1.0/smartphone/archive.png"><img src="screenshots/1.1.0/smartphone/archive.png" width="230" alt="Archived subscriptions in PHX SubTrack 1.1.0"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Budget</strong><br><a href="screenshots/1.1.0/smartphone/budget.png"><img src="screenshots/1.1.0/smartphone/budget.png" width="230" alt="Monthly budget and category breakdown with sample data"></a></td>
+    <td align="center"><strong>Settings / Einstellungen</strong><br><a href="screenshots/1.1.0/smartphone/settings.png"><img src="screenshots/1.1.0/smartphone/settings.png" width="230" alt="PHX SubTrack settings"></a></td>
+    <td align="center"><strong>About / Über SubTrack</strong><br><a href="screenshots/1.1.0/smartphone/about.png"><img src="screenshots/1.1.0/smartphone/about.png" width="230" alt="About dialog with MCJocky, version 1.1.0, and GitHub button"></a></td>
   </tr>
 </table>
 
-### Tablet
+### Tablet · Pixel Tablet
 
 <table>
   <tr>
-    <td align="center"><strong>Landscape overview</strong><br><a href="screenshots/1.0/tablet/overview-landscape.png"><img src="screenshots/1.0/tablet/overview-landscape.png" width="460" alt="PHX SubTrack tablet landscape overview"></a></td>
-    <td align="center"><strong>Landscape subscriptions</strong><br><a href="screenshots/1.0/tablet/subscriptions-landscape.png"><img src="screenshots/1.0/tablet/subscriptions-landscape.png" width="460" alt="PHX SubTrack tablet landscape subscription list"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Landscape budget</strong><br><a href="screenshots/1.0/tablet/budget-landscape.png"><img src="screenshots/1.0/tablet/budget-landscape.png" width="460" alt="PHX SubTrack tablet landscape budget"></a></td>
-    <td align="center"><strong>Portrait overview</strong><br><a href="screenshots/1.0/tablet/overview-portrait.png"><img src="screenshots/1.0/tablet/overview-portrait.png" width="280" alt="PHX SubTrack tablet portrait overview"></a></td>
+    <td align="center"><strong>Overview / Übersicht</strong><br><a href="screenshots/1.1.0/tablet/overview-landscape.png"><img src="screenshots/1.1.0/tablet/overview-landscape.png" width="460" alt="Tablet landscape overview with donut and outlined category rows"></a></td>
+    <td align="center"><strong>Archive / Archiv</strong><br><a href="screenshots/1.1.0/tablet/archive-landscape.png"><img src="screenshots/1.1.0/tablet/archive-landscape.png" width="460" alt="Tablet archive view with side navigation"></a></td>
   </tr>
 </table>
 
-### Foldable
+### Foldable · Pixel 10 Pro Fold
 
-<table>
-  <tr>
-    <td align="center"><strong>Unfolded</strong><br><a href="screenshots/1.0/fold/open.png"><img src="screenshots/1.0/fold/open.png" width="430" alt="PHX SubTrack on an unfolded Pixel Fold"></a></td>
-    <td align="center"><strong>Folded</strong><br><a href="screenshots/1.0/fold/closed.png"><img src="screenshots/1.0/fold/closed.png" width="220" alt="PHX SubTrack on a folded Pixel Fold"></a></td>
-  </tr>
-</table>
+<a href="screenshots/1.1.0/fold/overview-open.png"><img src="screenshots/1.1.0/fold/overview-open.png" width="440" alt="PHX SubTrack 1.1.0 on the unfolded Pixel 10 Pro Fold"></a>
 
-Older screenshots remain available in the [`screenshots/0.9.7`](screenshots/0.9.7) directory.
+Historical screenshots remain in [screenshots/1.0](screenshots/1.0) and [screenshots/0.9.7](screenshots/0.9.7). / Frühere Aufnahmen bleiben in diesen Ordnern erhalten.
 
-## Installation
+## Features / Funktionen
 
-1. Download **`PHX-SubTrack-v1.0.1.apk`** from the 1.0.1 release.
-2. Open the downloaded APK on your Android device.
-3. If Android asks, allow your browser or file manager to install apps from this source.
-4. Install the update over your existing PHX SubTrack version to retain local data.
+- Four pages: Overview, Subscriptions, Budget, Settings / Vier Seiten: Übersicht, Abos, Budget, Einstellungen.
+- Adaptive phone, tablet, and supported foldable layouts, including resizable app windows / Adaptive Ansichten auch bei Größenänderungen des App-Fensters.
+- Monthly, quarterly, half-yearly, and yearly billing / Monatliche, vierteljährliche, halbjährliche und jährliche Abrechnung.
+- Search, custom categories, filters, category colors and visibility / Suche, eigene Kategorien, Filter, Farben und Sichtbarkeit.
+- Optional, reorderable monthly-cost and available-budget cards / Optionale, verschiebbare Monatskosten- und Budgetkarten.
+- German and English, multiple themes, accent colors, and app icons / Deutsch und Englisch, verschiedene Designs, Akzentfarben und App-Icons.
+- Local region-based currency suggestion for new users; display currencies do not convert stored amounts / Lokaler Währungsvorschlag nach Geräteregion bei neuen Nutzern; keine Umrechnung gespeicherter Beträge.
+- Optional reminders, daily GitHub update checks, JSON backup/restore, and CSV export / Optionale Erinnerungen, tägliche GitHub-Updateprüfung, JSON-Backup und CSV-Export.
+- Free, no required account, no ads or paid feature unlocks / Kostenlos, ohne erforderliches Konto, Werbung oder kostenpflichtige Freischaltungen.
 
-SubTrack checks GitHub Releases once per day. You can also run a manual check from **Settings → Check for updates**.
+## Data and backup compatibility / Daten und Backup-Kompatibilität
 
-## Data, backups, and privacy
+Data stays on your device. Export a backup through Settings before changing devices or reinstalling. Older compatible backups remain readable. The existing backup schema stays at version 2 with an optional archive field. **Restore backups containing archived subscriptions with version 1.1.0 or newer:** older app versions do not understand archive status and may treat those entries as active.
 
-Subscription data and settings remain on your device. Backups are created only when you choose **Create backup**. Existing 0.9.5, 0.9.6, and 0.9.7 app data and compatible backup files remain supported by version 1.0.1.
+Deine Daten bleiben auf deinem Gerät. Erstelle vor einem Gerätewechsel oder einer Neuinstallation ein Backup in den Einstellungen. Ältere kompatible Backups bleiben lesbar. Das Backup-Schema bleibt bei Version 2 mit einem optionalen Archivfeld. **Backups mit archivierten Abos mit Version 1.1.0 oder neuer wiederherstellen:** Ältere App-Versionen verstehen den Archivstatus nicht und können solche Einträge als aktiv behandeln.
 
-On a new installation, SubTrack can suggest a display currency from Android's configured device region. This happens locally and uses no location permission, GPS, IP lookup, or network-based location. Changing the display currency never converts saved amounts.
+Currency suggestions use Android's configured region locally, without GPS, location permission, or IP-based location. / Währungsvorschläge verwenden lokal die Android-Geräteregion, ohne GPS, Standortberechtigung oder IP-Ortung.
 
-## Languages and appearance
+## Device support / Geräteunterstützung
 
-SubTrack is available in German and English. When **System language** is selected, German devices use German and other system languages use English. Available appearances include Light, Graphite, Midnight, Deep Black, and System, combined with selectable accent colors and app icons.
+Phones remain in portrait where Android permits it. Tablets and supported book-style foldables support adaptive portrait and landscape layouts. Android's window-management rules can override orientation requests. **Flip/clamshell foldables, their cover displays, and half-open tabletop modes are not officially supported.**
 
-## Device support
-
-PHX SubTrack 1.0 was validated on a Pixel 6, Pixel Tablet, and Pixel 10 Pro Fold in supported folded and unfolded configurations. Flip and clamshell devices, including cover displays and half-open tabletop modes, are not officially supported.
+Smartphones bleiben im Hochformat, soweit Android dies zulässt. Tablets und unterstützte Book-Foldables bieten adaptive Hoch- und Querformatansichten. Android kann Ausrichtungswünsche durch seine Fensterverwaltung übersteuern. **Flip-/Clamshell-Foldables, deren Außendisplays und halb geöffnete Tischmodi werden nicht offiziell unterstützt.**
 
 ## Feedback
 
-Use **Settings → Bug Report** inside the app or open a [GitHub issue](https://github.com/MCJocky/PHX-SubTrack-Releases/issues) if you encounter a problem.
+Use **Settings → Bug Report** or [open a GitHub issue](https://github.com/MCJocky/PHX-SubTrack-Releases/issues). / Nutze **Einstellungen → Bug Report** oder [erstelle ein GitHub-Issue](https://github.com/MCJocky/PHX-SubTrack-Releases/issues).
 
-## Release history
-
-See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
-
+Developer / Entwickler: **MCJocky**.
