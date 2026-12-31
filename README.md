@@ -4,13 +4,13 @@ A free, local subscription tracker for Android phones, tablets, and supported bo
 
 Ein kostenloser, lokaler Abo-Tracker für Android-Smartphones, Tablets und unterstützte Book-Foldables. Behalte laufende Kosten, Budgets und nächste Abbuchungen ohne Benutzerkonto im Blick.
 
-![Version 1.1.0](https://img.shields.io/badge/version-1.1.0-ec2b7a)
+![Version 1.2.0](https://img.shields.io/badge/version-1.2.0-ec2b7a)
 ![Stable](https://img.shields.io/badge/status-stable-22c55e)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84)
 
 ## Download / Herunterladen
 
-**[Download PHX-SubTrack-v1.1.0.apk](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/download/v1.1.0/PHX-SubTrack-v1.1.0.apk)** · **[Release 1.1.0](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/tag/v1.1.0)**
+**[Download PHX-SubTrack-v1.2.0.apk](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/download/v1.2.0/PHX-SubTrack-v1.2.0.apk)** · **[Release 1.2.0](https://github.com/MCJocky/PHX-SubTrack-Releases/releases/tag/v1.2.0)**
 
 Android **8.0 (API 26)** or newer. One APK for all supported device types. Install over the existing app to retain your local data; do not uninstall first. If Android asks, allow your browser or file manager to install apps from this source.
 
@@ -18,27 +18,25 @@ Android **8.0 (API 26)** oder neuer. Eine APK für alle unterstützten Gerätety
 
 Checksums / Prüfsummen: [SHA256SUMS.txt](SHA256SUMS.txt)
 
-## What's new in 1.1.0
+## What's new in 1.2.0
 
-- **Subscription archive:** archive services you no longer use and reactivate them later without losing their details. Archived entries are excluded from active costs, budgets, the donut, upcoming payments, and monthly reminders.
-- **Clear archive controls:** Active and Archived buttons match the category filters. Swiping archived entries offers reactivation. Deletion from the archive has a separate button, confirmation, and Undo.
-- **Quieter, clearer overview:** subtle outlines make donut categories visibly interactive; dialog actions stay stable while closing after archiving or reactivation.
-- **More reliable saving:** data loading and writes run in the background; changes are applied after successful storage, with error feedback on failed saves.
-- **Budget and restore improvements:** preserve budget precision and recover from partially failed or interrupted backup restores.
-- **Current dates and About:** payment dates refresh on resume and day changes. The new About dialog shows developer MCJocky, the version, and a GitHub project button.
-- **Exports:** backups retain archive status; CSV adds a Status column.
+- **Exact amounts:** amounts and budget are calculated and stored with exact decimals.
+- **Editing is safe:** saving a subscription no longer rounds amounts, moves a billing day at month end or switches a hidden category.
+- **More reliable reminders:** they arrive even without the “Alarms & reminders” access (then around the chosen time) and are caught up after a restart.
+- **Crash fixed** when adding a category named like “contract”.
+- **Large fonts and accessibility:** labels, amounts and dates are no longer cut off; delete and reactivate with a screen reader.
+- **Battery:** the overview only animates while you edit it.
 
 Full bilingual notes: [RELEASE_NOTES.md](RELEASE_NOTES.md). Previous releases: [CHANGELOG.md](CHANGELOG.md).
 
-## Neu in 1.1.0
+## Neu in 1.2.0
 
-- **Abo-Archiv:** Nicht mehr genutzte Dienste archivieren und später mit allen Details reaktivieren. Archivierte Einträge zählen nicht zu aktiven Kosten, Budget, Donut, nächsten Abbuchungen oder monatlichen Erinnerungen.
-- **Klare Archivbedienung:** Aktiv und Archiv im Stil der Kategoriefilter. Wischen im Archiv bietet Reaktivieren. Zum Löschen gibt es einen separaten Button mit Bestätigung und Rückgängig-Option.
-- **Ruhigere, deutlichere Übersicht:** Dezente Konturen kennzeichnen die anklickbaren Donut-Kategorien. Beim Schließen wechseln die Archiv-Buttons nicht mehr kurz ihren Inhalt.
-- **Zuverlässiger speichern:** Laden und Speichern laufen im Hintergrund. Änderungen werden erst nach erfolgreicher Speicherung übernommen; Fehler werden angezeigt.
-- **Budget und Wiederherstellung:** Genauere Budgets sowie Schutz vor teilweise übernommenen oder unterbrochenen Backup-Wiederherstellungen.
-- **Aktuelle Termine und Info-Dialog:** Abbuchungsdaten aktualisieren sich beim Zurückkehren und bei Tageswechseln. „Über SubTrack“ zeigt Entwickler MCJocky, Version und einen GitHub-Button.
-- **Export:** Backups bewahren den Archivstatus; CSV erhält eine Status-Spalte.
+- **Exakte Beträge:** Beträge und Budget werden mit exakten Dezimalzahlen berechnet und gespeichert.
+- **Sicher bearbeiten:** Beim Speichern werden keine Beträge mehr gerundet, Abbuchungstage am Monatsende verschoben oder ausgeblendete Kategorien gewechselt.
+- **Verlässlichere Erinnerungen:** Sie kommen auch ohne die Freigabe „Alarme & Erinnerungen“ (dann ungefähr zur eingestellten Zeit) und werden nach einem Neustart nachgeholt.
+- **Absturz behoben** beim Anlegen einer Kategorie mit Namen wie „contract“.
+- **Große Schrift und Bedienungshilfen:** Beschriftungen, Beträge und Datum werden nicht mehr abgeschnitten; Löschen und Reaktivieren auch mit Screenreader.
+- **Akku:** Die Übersicht animiert nur noch im Bearbeitungsmodus.
 
 Vollständige zweisprachige Hinweise: [RELEASE_NOTES.md](RELEASE_NOTES.md). Versionsverlauf: [CHANGELOG.md](CHANGELOG.md).
 

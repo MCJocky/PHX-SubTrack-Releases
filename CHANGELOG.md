@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0 — 2026-12-31
+
+- Calculate, store and display all amounts and the budget with exact decimals; the storage and backup format is unchanged.
+- Editing a subscription no longer changes untouched values (amount precision, month-end billing day, hidden category).
+- Deliver reminders without the exact-alarm access (approximately) and catch up a reminder missed by less than 24 hours.
+- Fixed a crash when adding a category named like a reserved name, and several smaller issues.
+- Labels, amounts and dates are no longer cut off with large fonts; screen readers can delete and reactivate subscriptions.
+- The overview no longer animates outside widget editing; removed an unused permission.
+- Split large screens into smaller parts and added tests for money, compatibility, reminders and editing.
+
+Full notes / Vollständige Hinweise: [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
 ## 1.1.0 — 2026-10-31
 
 - Outlined the dashboard's clickable donut-category rows, highlighting the selected category in the accent color.
@@ -16,8 +28,6 @@
 - Added the About SubTrack dialog with developer information, installed version, and a styled GitHub project button.
 - Added tests for archive/reactivation, CSV status, precise budgets, failed writes, rollback recovery, month ends, leap years, and state restoration.
 - Kept the existing category-visibility behavior, supported languages, currencies, navigation, and minimum Android version.
-
-Full notes / Vollständige Hinweise: [RELEASE_NOTES.md](RELEASE_NOTES.md).
 
 ## 1.0.1 — 2026-10-03
 
